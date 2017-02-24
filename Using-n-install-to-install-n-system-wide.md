@@ -11,7 +11,7 @@ curl -L https://git.io/n-install | N_PREFIX=/usr/local/opt/n bash -s -- lts
 
 * While your shell initialization file(s) are still updated to define env. variable `N_PREFIX` and to add `/usr/local/opt/n/bin` to the `PATH`, you must  also define `export N_PREFIX=/usr/local/opt/n` in a _global_ shell initialization file such as `/etc/profile/` (`sh`, `bash`, `ksh`) or `/etc/zshenv` (`zsh`); add the following line (requires `sudo`):
 
-      export N_PREFIX=/usr/local/opt/n; PATH+=":$N_PREFIX/bin"
+        export N_PREFIX=/usr/local/opt/n; PATH+=":$N_PREFIX/bin"
 
   In the simplest case:
 
