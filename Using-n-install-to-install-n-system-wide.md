@@ -1,4 +1,4 @@
-`n-install` isn't really designed for system-wide installation, you can do it with a few extra steps.
+`n-install` isn't really designed for system-wide installation, but you can do it with a few extra steps.
 
 A possible use case is the need to run scripts using a different user identity.
 
