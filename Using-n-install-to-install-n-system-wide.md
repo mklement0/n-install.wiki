@@ -2,7 +2,7 @@
 
 A possible use case is the need to run scripts using a different user identity.
 
-Here's how to install to `/usr/local/opt/n`:
+Here's an example that installs to `/usr/local/opt/n`, preinstalling the LTS `node `version`:
 
 ```sh
 curl -L https://git.io/n-install | N_PREFIX=/usr/local/opt/n bash -s -- lts
