@@ -1,1 +1,1 @@
-Welcome to the n-install wiki!
+A loose collection of supplementary information.
