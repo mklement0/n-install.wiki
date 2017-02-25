@@ -1,1 +1,1 @@
-A loose collection of supplementary information.
+A loose collection of supplementary information - see sidebar.
